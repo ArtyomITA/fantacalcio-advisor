@@ -1,0 +1,164 @@
+# ============================================================
+# FANTACALCIO ADVISOR — .gitignore
+# ============================================================
+
+
+# ─── DATASET & FILE DATI ────────────────────────────────────
+# Excel grezzi esportati da FC-Tool (contengono dati della lega)
+*.xlsx
+*.xls
+*.csv
+
+# File TOON generati (vengono rigenerati dagli script)
+*.toon
+
+# Eventuali dump JSON o parquet di dati
+*.json.gz
+*.parquet
+*.feather
+*.pickle
+*.pkl
+
+
+# ─── PYTHON ─────────────────────────────────────────────────
+# Virtual environment
+.venv/
+venv/
+env/
+ENV/
+.env/
+
+# Cache Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.pyo
+*.pyc
+
+# Distribuzioni / packaging
+*.egg-info/
+dist/
+build/
+.eggs/
+*.whl
+*.egg
+
+# MyPy / type checkers
+.mypy_cache/
+.dmypy.json
+dmypy.json
+.pytype/
+
+# pytest
+.pytest_cache/
+.coverage
+htmlcov/
+
+# Jupyter
+.ipynb_checkpoints/
+*.ipynb
+
+
+# ─── NODE / FRONTEND ────────────────────────────────────────
+node_modules/
+fantacalcio-advisor/dist/
+fantacalcio-advisor/dist-ssr/
+*.local
+
+# Vite cache
+fantacalcio-advisor/.vite/
+
+
+# ─── VARIABILI D'AMBIENTE & SEGRETI ─────────────────────────
+.env
+.env.*
+.env.local
+.env.development.local
+.env.test.local
+.env.production.local
+*.pem
+*.key
+*.p12
+*.pfx
+secrets/
+credentials/
+
+
+# ─── SISTEMA OPERATIVO ──────────────────────────────────────
+# Windows
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+$RECYCLE.BIN/
+*.lnk
+
+# macOS
+.DS_Store
+.AppleDouble
+.LSOverride
+._*
+.Spotlight-V100
+.Trashes
+
+# Linux
+*~
+.fuse_hidden*
+.nfs*
+
+
+# ─── EDITOR & IDE ───────────────────────────────────────────
+# VS Code (salvo extensions.json che è utile condividere)
+.vscode/*
+!.vscode/extensions.json
+
+# JetBrains
+.idea/
+*.iml
+*.iws
+*.ipr
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+*.sw?
+
+# Vim / Emacs
+*.swp
+*.swo
+*~
+
+
+# ─── LOG & OUTPUT TEMPORANEI ────────────────────────────────
+logs/
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+lerna-debug.log*
+
+
+# ─── FILE GRANDI / BINARI ───────────────────────────────────
+# Archivi
+*.zip
+*.tar.gz
+*.rar
+*.7z
+
+# Immagini/media pesanti
+*.mp4
+*.mov
+*.avi
+*.psd
+*.ai
+*.sketch
+
+
+# ─── REPORT & ARTEFATTI ML ──────────────────────────────────
+reports/
+models/
+*.cbm
+*.joblib
+*.h5
+*.pt
+*.safetensors
