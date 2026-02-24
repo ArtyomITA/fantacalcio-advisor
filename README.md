@@ -1,4 +1,4 @@
-# ⚽ Fantacalcio Advisor
+# ⚽ Fantacalcio Advisor (Asta di Riparazione)
 
 > **Un motore di analisi e raccomandazione multi-algoritmo per la gestione avanzata della rosa al Fantacalcio.**
 > Da dati grezzi Excel a scoring AI-powered, in un'unica pipeline locale.
