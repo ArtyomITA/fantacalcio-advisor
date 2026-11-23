@@ -1,5 +1,7 @@
 # ⚽ Fantacalcio Advisor (Asta di Riparazione)
 
+Di **Adrian Ciprian Iancu** · [GitHub](https://github.com/ArtyomITA) · [Hugging Face](https://huggingface.co/adriandj3) · [LinkedIn](https://www.linkedin.com/in/adrian-ciprian-iancu-a2a477391) · [sito](https://artyomita.github.io/)
+
 > **Un motore di analisi e raccomandazione multi-algoritmo per la gestione avanzata della rosa al Fantacalcio.**
 > Da dati grezzi Excel a scoring AI-powered, in un'unica pipeline locale.
 
@@ -85,7 +87,7 @@ Il parser in [`fantacalcio-advisor/src/lib/toon.ts`](fantacalcio-advisor/src/lib
 
 ---
 
-## ⚙️ Formula di Scoring (NO_ALGO — Base)
+## ⚙️ Formula di Scoring (NO_ALGO: Base)
 
 ```
 score = FM × wFM + MV × wMV + QUOT × wQuot + FVM × wFVM
@@ -106,11 +108,11 @@ Tutti i pesi sono modificabili in tempo reale via slider nella UI.
 
 | #  | Nome                            | Status              | Descrizione                                                               |
 | -- | ------------------------------- | ------------------- | ------------------------------------------------------------------------- |
-| — | **NO_ALGO**               | ✅ Produzione       | Score lineare base (FM + MV + Quot + FVM)                                 |
-| 1  | **ALGO 1 – Advanced**    | 🔶 Struttura pronta | Integra xG, xA, probabilità titolarità, difficoltà calendario          |
-| 2  | **ALGO 2 – AI/ML**       | 🟡 Mock attivo      | Predizioni fantapunti futuri con modello AI (ora: simulazione statistica) |
-| 3  | **ALGO 3 – Monte Carlo** | 🟡 Stub             | Ottimizzazione combinatoria con simulazione stocastica                    |
-| 4  | **ALGO 4 – Ensemble**    | 🔴 Non iniziato     | Combina i 3 algoritmi con pesi configurabili                              |
+|, | **NO_ALGO**               | ✅ Produzione       | Score lineare base (FM + MV + Quot + FVM)                                 |
+| 1  | **ALGO 1, Advanced**    | 🔶 Struttura pronta | Integra xG, xA, probabilità titolarità, difficoltà calendario          |
+| 2  | **ALGO 2, AI/ML**       | 🟡 Mock attivo      | Predizioni fantapunti futuri con modello AI (ora: simulazione statistica) |
+| 3  | **ALGO 3, Monte Carlo** | 🟡 Stub             | Ottimizzazione combinatoria con simulazione stocastica                    |
+| 4  | **ALGO 4, Ensemble**    | 🔴 Non iniziato     | Combina i 3 algoritmi con pesi configurabili                              |
 
 ---
 
@@ -119,7 +121,7 @@ Tutti i pesi sono modificabili in tempo reale via slider nella UI.
 | Layer                   | Stack                                                       |
 | ----------------------- | ----------------------------------------------------------- |
 | **Frontend**      | React 19, TypeScript 5.9, Vite 7                            |
-| **Stato app**     | Custom store (`leagueStore.ts`) — niente Redux o Zustand |
+| **Stato app**     | Custom store (`leagueStore.ts`), niente Redux o Zustand |
 | **Dati**          | Formato TOON custom, parser TypeScript nativo               |
 | **Data Pipeline** | Python 3.11+, pandas, openpyxl, pathlib                     |
 | **Styling**       | CSS Modules per componente                                  |
